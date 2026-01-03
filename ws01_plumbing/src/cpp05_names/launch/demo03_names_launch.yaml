@@ -1,0 +1,18 @@
+launch:
+  - node:
+      pkg: "turtlesim"
+      exec: "turtlesim_node"
+      name: "turtle3"
+  - node:
+      pkg: "turtlesim"
+      exec: "turtlesim_node"
+      name: "turtle1"
+      namespace: "t3"
+      remap:
+        - from: "/t3/turtle1/cmd_vel"
+          to: "/cmd_vel"
+  - node:
+      pkg: "turtlesim"
+      exec: "turtlesim_node"
+      namespace: "t3"
+      name: "turtle3"
