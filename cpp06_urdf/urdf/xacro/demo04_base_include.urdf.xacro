@@ -1,0 +1,5 @@
+<!-- 需求：包含其他xacro文件 -->
+<robot name="demo04_base_include" xmlns:xacro="http://wiki.ros.org/xacro">
+    <xacro:include filename="demo02_base_pro.urdf.xacro" />
+    <xacro:include filename="demo03_base_func.urdf.xacro" />
+</robot>

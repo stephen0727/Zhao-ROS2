@@ -1,0 +1,11 @@
+<!-- 演示宏的定义与调用 -->
+<robot name="demo03_func" xmlns:xacro="http://wiki.ros.org/xacro">
+    <!-- 变量声明； -->
+    <xacro:macro name="get_sum" params="num1 num2" >
+        <sum value="${num1 + num2}" />
+    </xacro:macro >
+
+    <!-- 2.宏调用 -->
+    <xacro:get_sum num1="20" num2="30" />
+    <xacro:get_sum num1="70" num2="80" />
+</robot>

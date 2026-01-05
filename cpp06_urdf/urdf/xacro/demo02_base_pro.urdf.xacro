@@ -1,0 +1,15 @@
+<!-- 演示变量使用
+    1. 创建变量声明 
+    2. 变量调用
+    3. 变量运算
+-->
+<robot name="demo02_pro" xmlns:xacro="http://wiki.ros.org/xacro">
+    <!-- 变量声明； -->
+    <xacro:property name="num1" value="10" />
+    <xacro:property name="num2" value="20" />
+
+    <!-- 变量调用； -->
+    <car length="${num1}" width="${num2}" />
+    <!-- 变量运算； -->
+    <car value="${num1 * num2}" />
+</robot>
